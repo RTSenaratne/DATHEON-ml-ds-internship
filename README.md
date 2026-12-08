@@ -1,14 +1,14 @@
-# DATHEON Machine Learning & Data Science Internship
+# DATHEON Machine Learning & Data Science Projects
 
-This repository contains the practical tasks completed during my DATHEON Machine Learning and Data Science internship. The projects cover supervised classification, regression, customer churn analysis, and natural language processing.
+This repository documents four hands-on tasks completed through DATHEON's Machine Learning & Data Science program. The projects cover classification, regression, customer churn analysis, and natural language processing.
 
-## Internship completion
+## Program certificate and evaluation
 
-I completed the **Machine Learning & Data Science Internship** over four weeks, with a completion date of **December 6, 2026**. The certificate lists ID **CERT-DT-2026-FDSGQ** and can be verified at [Datheon's certificate verification page](https://datheon.in/verify).
+The certificate's official title is **Machine Learning & Data Science Internship**. This repository documents the four project tasks completed through the program. The certificate lists a four-week duration, completion date of **December 6, 2026**, and ID **CERT-DT-2026-FDSGQ**. It can be checked at [Datheon's certificate verification page](https://datheon.in/verify).
 
 The accompanying technical scorecard reports **Grade A+ (Distinction)** and a composite rating of **9.3/10**. Its category scores were 9.8/10 for code architecture and functions, 9.5/10 for functional correctness and state logic, 9.2/10 for code hygiene, and 8.2/10 for input resilience and test validation.
 
-The scorecard's recommendations for future projects were to add Python type hints, expand automated test coverage, and keep environment configuration and secrets outside source files.
+The scorecard recommends adding Python type hints, expanding automated test coverage, and keeping environment configuration and secrets outside source files.
 
 ## Repository structure
 
